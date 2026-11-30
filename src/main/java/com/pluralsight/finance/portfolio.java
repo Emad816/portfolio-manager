@@ -3,9 +3,9 @@ package com.pluralsight.finance;
 import java.util.ArrayList;
 
 public class portfolio {
-    String name;
-    String owner;
-    ArrayList<Valuable> assets;
+    private String name;
+    private String owner;
+    private ArrayList<Valuable> assets;
 
     public portfolio(String name, String owner) {
         this.name = name;
