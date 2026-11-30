@@ -23,4 +23,24 @@ public class portfolio {
         }
         return value;
     }
+
+    public Valuable getMostValuable() {
+        Valuable mostValuable = null;
+        for (Valuable asset : assets) {
+            if (mostValuable == null || asset.getValue() > mostValuable.getValue()) {
+                mostValuable = asset;
+            }
+        }
+        return mostValuable;
+    }
+
+    public Valuable getLeastValuable() {
+        Valuable leastValuable = null;
+        for (Valuable asset : assets) {
+            if (leastValuable == null || asset.getValue() < leastValuable.getValue()) {
+                leastValuable = asset;
+            }
+        }
+        return leastValuable;
+    }
 }
