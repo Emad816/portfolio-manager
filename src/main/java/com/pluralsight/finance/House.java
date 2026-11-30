@@ -1,9 +1,9 @@
 package com.pluralsight.finance;
 
 public class House  extends FixedAsset{
-    int yearBuilt;
-    int squareFeet;
-    int bedrooms;
+    private int yearBuilt;
+    private int squareFeet;
+    private int bedrooms;
 
     public House(String name, double marketValue, int yearBuilt, int squareFeet, int bedrooms) {
         super(name, marketValue);
@@ -14,6 +14,6 @@ public class House  extends FixedAsset{
 
     @Override
     public double getValue() {
-        return this.marketValue;
+        return super.getValue();
     }
 }

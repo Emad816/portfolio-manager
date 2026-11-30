@@ -1,9 +1,9 @@
 package com.pluralsight.finance;
 
 public class CreditCard implements Valuable {
-    String name;
-    String accountNumber;
-    double balance;
+    private String name;
+    private String accountNumber;
+    private double balance;
 
     public CreditCard(String name, String accountNumber, double balance) {
         this.name = name;

@@ -1,7 +1,7 @@
 package com.pluralsight.finance;
 
 public class Jewelry extends FixedAsset{
-    double karat;
+    private double karat;
 
     public Jewelry(String name, double marketValue, double karat) {
         super(name, marketValue);
@@ -10,6 +10,6 @@ public class Jewelry extends FixedAsset{
 
     @Override
     public double getValue() {
-        return marketValue;
+        return super.getValue();
     }
 }
